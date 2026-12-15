@@ -23,17 +23,17 @@
 
 ---
 
-## Projekts:
+## Projects:
 
-### Freelancer Projekts:
+### Freelancer Projects:
 - Orbitals (Projekt planner)
 - Shuttle list service (Stiftung Louisenlund)
 - Water analysis/Plotting of data from the Schlei (Stiftung Louisenlund)
 
-### Current Projekts:
+### Current Projects:
 - StammTools (Managment Platform for Pfadfinderinnen und Pfadfinder Stamm Ansgar e.V.)
 
-### Finished Projekts:
+### Finished Projects:
 - MINT-Cam
 - MINT-Arduino
 - MINT-Web-Server
